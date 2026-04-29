@@ -1,1 +1,2 @@
-# zetheta-zk-audit-J-Sampathkumar
+CONFIDENTIAL - Property of Zetheta Algorithms Private Limited
+Unauthorized use or sharing is strictly prohibited.
