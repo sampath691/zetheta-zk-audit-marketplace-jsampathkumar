@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+eth-account
+web3
+python-multipart
+pytest
+httpx
